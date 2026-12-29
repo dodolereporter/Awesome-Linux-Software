@@ -1039,6 +1039,7 @@ _For a more comprehensive/advanced/better categorized/... list of Linux audio so
 - [![Open-Source Software][oss icon]](https://github.com/WaterfoxCo/Waterfox) [Waterfox](https://www.waterfox.net/) - Fork of Firefox. Waterfox gives you a sane way to browse the web. Built with you, the user, in mind.
 - [Wavebox](https://wavebox.io) - A feature-rich Chromium browser that's built for productive working across Google Workspaces, Microsoft Teams, ClickUp, Monday, Atlassian, Asana, AirTable, Slack, and every other web app you use to get work done.
 - [Yandex](https://browser.yandex.com) - Fast and convenient browser.
+- [![Open-Source Software][oss icon]](https://github.com/yorbrowser/yor) [Yor](https://yorbrowser.com/) - A Chromium-based browser with its tabs in a sidebar, spaces, split view and a command bar, in the style of Arc.
 - [![Open-Source Software][oss icon]](https://github.com/zen-browser/desktop) [Zen Browser](https://zen-browser.app/) - Zen is a firefox-based browser with the aim of pushing your productivity to a new level.
 
 #### Supportive Tool
